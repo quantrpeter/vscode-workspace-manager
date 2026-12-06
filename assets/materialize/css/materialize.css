@@ -5266,7 +5266,7 @@ small {
 }
 
 .btn:hover, .btn-large:hover, .btn-small:hover {
-  background-color: #2bbbad;
+  background-color: #57b9ff;
 }
 
 .btn-floating {
@@ -7605,7 +7605,7 @@ input[type=range]::-ms-thumb {
 }
 
 .sidenav li > a.btn:hover, .sidenav li > a.btn-large:hover, .sidenav li > a.btn-small:hover, .sidenav li > a.btn-large:hover {
-  background-color: #2bbbad;
+  background-color: #57b9ff;
 }
 
 .sidenav li > a.btn-floating:hover {

@@ -277,8 +277,8 @@ export function activate(context: vscode.ExtensionContext) {
 		html = html.replace('value=""', `value="${oldName}"`);
 
 		// Get webview URIs for Materialize assets
-		const cssUri = panel.webview.asWebviewUri(vscode.Uri.file(path.join(context.extensionPath, 'assets', 'materialize', 'css', 'materialize.min.css')));
-		const jsUri = panel.webview.asWebviewUri(vscode.Uri.file(path.join(context.extensionPath, 'assets', 'materialize', 'js', 'materialize.min.js')));
+		const cssUri = panel.webview.asWebviewUri(vscode.Uri.file(path.join(context.extensionPath, 'assets', 'materialize', 'css', 'materialize.css')));
+		const jsUri = panel.webview.asWebviewUri(vscode.Uri.file(path.join(context.extensionPath, 'assets', 'materialize', 'js', 'materialize.js')));
 
 		// Inject CSS and JS links before </head> and before </body>
 		html = html.replace('</head>', `<link rel="stylesheet" href="${cssUri}">\n</head>`);
